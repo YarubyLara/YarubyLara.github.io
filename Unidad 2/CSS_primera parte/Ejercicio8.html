@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 9</title>
+    
+    <style>
+        /* 1. REGLA BASE (Elemento Padre): Propiedades heredables en BODY */
+        body {
+            /* Se hereda a todos los hijos (h1, h2, h3, p) */
+            color: blue; /* Color de texto gris oscuro (se hereda) */
+            font-family: Century Gothic, sans-serif; /* Fuente base (se hereda) */
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        /* 2. REGLAS ESPECÍFICAS (Elementos Hijos): Redefinen la fuente heredada */
+        h1 {
+            font-family: 'Times New Roman', serif; /* Anula la fuente del body */
+        }
+
+        h2 {
+            font-family: Courier, monospace; /* Anula la fuente del body */
+        }
+
+        h3 {
+            font-family: Arial, sans-serif; /* Anula la fuente del body */
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Título H1: Times New Roman</h1>
+    
+    <h2>Título H2: Courier</h2>
+    
+    <h3>Título H3: Arial</h3>
+
+    <p>
+        Este es un párrafo. Hereda tanto el color de texto azul como la fuente Century Gothic definidos en la regla del elemento body.
+    </p>
+
+</body>
+</html>

@@ -1,0 +1,10 @@
+a {
+    color: blue;
+    padding: 5px;
+}
+a {
+    text-decoration: line-through; 
+}
+a:link, a:visited, a:hover, a:active {
+    text-decoration: line-through;
+}

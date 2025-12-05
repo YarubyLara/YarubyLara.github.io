@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Desarrollo Web - Contenido</title>
+    <link rel="stylesheet" href="index.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">MENU</div>
+        <div class="header-title">
+            <h1>Estructura de Unidades</h1>
+            <p>HTML, CSS y JavaScript</p>
+        </div>
+        <div class="search-box">
+            <i class="fas fa-search search-icon"></i> 
+            <input type="text" id="searchInput" placeholder="Buscar en el menú..." aria-label="Búsqueda" onkeyup="filterMenu()">
+        </div>
+        </header>
+
+    <div class="container">
+        <aside class="sidebar">
+            <nav class="menu">
+                <ul id="menuList">
+                    <li class="menu-item main-item active"> 
+                        <a href="#">
+                            <span class="icon">📄</span>
+                            Resumen de Contenidos
+                        </a>
+                    </li>
+                    <li class="menu-item section-title">💻 UNIDAD 1: HTML</li>
+                    <li class="menu-item has-submenu">
+                        <ul class="submenu">
+                            <li class="submenu-item"><a href="U1_Conceptos.html">Conceptos generales</a></li>
+                            <li class="submenu-item"><a href="U1_Configuración.html">Configuración de entorno de desarrollo web</a></li>
+                            <li class="submenu-item"><a href="U1_Entorno.html">Entornos de desarrollo web</a></li>
+                            <li class="submenu-item"><a href="U1_EjerciciosHTML.html">Ejercicios de HTML</a></li>
+                            <li class="submenu-item"><a href="U1_Atributos.html">Atributos</a></li>
+                            <li class="submenu-item"><a href="U1_Ejercicios_Conceptos.html">Ejercicios de conceptos básicos</a></li>
+                            <li class="submenu-item"><a href="U1_Eje_Tablas.html">Ejercicios de tablas </a></li>
+                            <li class="submenu-item"><a href="U1_eje_formularios.html">Ejercicios de formularios</a></li>
+                            <li class="submenu-item"><a href="U1_Etiquetas.html">Etiquetas</a></li>
+                            <li class="submenu-item"><a href="U1_Tabla_periodica.html">Tabla periodica de HTML</a></li>
+                        </ul>
+                    </li>
+                    <li class="menu-item section-title">🎨 UNIDAD 2: CSS</li>
+                    <li class="menu-item has-submenu">
+                        <ul class="submenu">
+                            <li class="submenu-item "><a href="U2_Ejercicios_Css_1.html">Ejercicios CSS - primera parte</a></li>
+                            <li class="submenu-item"><a href="U2_Ejercicios_Css_2.html">Ejercicios CSS - segunda parte</a></li>
+                            <li class="submenu-item"><a href="U2_Revista_css.html">Revista CSS</a></li>
+                        </ul>
+                    </li>
+                    <li class="menu-item section-title">⚛️ UNIDAD 3: JAVASCRIPT</li>
+                    <li class="menu-item has-submenu">
+                        <ul class="submenu">
+                            <li class="submenu-item"><a href="U3_Ejercicios_java1.html">Ejercicios JavaScript - primera parte</a></li>
+                            <li class="submenu-item"><a href="U3_Ejercicios_java2.html">Ejercicios JavaScript - segunda parte</a></li>
+                            <li class="submenu-item"><a href="U3_Revista_java.html">Revista JavaScript</a></li>
+                            <li class="submenu-item"><a href="U4_Prese1.html">Manejo de peticiones</a></li>
+                            <li class="submenu-item"><a href="U4_Prese2.html">Manejo de sesiones</a></li>
+                            <li class="submenu-item"><a href="U4_Prese3.html">Funciones básicas base de datos</a></li>
+                        </ul>
+                    </li>
+                    <li class="menu-item section-title">🗣️ UNIDAD 4: PRESENTACIONES</li>
+                    <li class="menu-item has-submenu">
+                        <ul class="submenu">
+                            <li class="submenu-item"><a href="U4_Prese4.html">Publicación local y remota</a></li>
+                            <li class="submenu-item"><a href="U4_Prese5.html">Publicación de una App web</a></li>
+                            <li class="submenu-item"><a href="U4_Prese6.html">Herramientas para la transferencia de archivos </a></li>
+                        </ul>
+                    </li>
+                    <li class="menu-item section-title">🎮 PROYECTO FINAL</li>
+                    <li class="menu-item has-submenu">
+                        <ul class="submenu">
+                            <li class="submenu-item"><a href="Proyecto.html">Pokédex</a></li>
+                            <li class="submenu-item"><a href="Conclu.html">Conclusiones</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <section class="hero-section">
+                <div class="hero-content">
+                    <h1 class="hero-title">Aplicaciones Web</h1>
+                    <p class="hero-subtitle">Proyecto Final para la materia de Aplicaciones Web</p>
+                </div>
+            </section>
+            <section class="info-section purpose-competence">
+                <div class="info-box">
+                    <div class="text-content">
+                        <h3 class="section-heading">Propósito de aprendizaje de la Asignatura</h3>
+                        <p>El estudiante desarrollará aplicaciones web con acceso a base de datos implementando programación orientada a objetos, para su publicación y distribución en internet.</p>
+                    </div>
+                </div>
+                <div class="info-box">
+                    <div class="text-content">
+                        <h3 class="section-heading">Competencia a la que contribuye la asignatura</h3>
+                        <p>Diseñar soluciones tecnológicas web y móviles con base en un análisis, utilizando algoritmos y estructuras de datos eficientes, patrones de diseño, base de datos, experiencia de usuario, metodologías y estándares con el fin de satisfacer los requerimientos considerados por la empresa.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="info-section details-section">
+                <div class="detail-column">
+                    <h3 class="column-heading">Funciones</h3>
+                    <p>Diseñar soluciones tecnológicas web y móviles con base en un análisis, utilizando algoritmos y estructuras de datos eficientes, patrones de diseño, base de datos, experiencia de usuario, metodologías y estándares con el fin de satisfacer los requerimientos considerados por la empresa.</p>
+                </div>
+                <div class="detail-column">
+                    <h3 class="column-heading">Capacidades</h3>
+                    <p>Realizar el diseño funcional y arquitectónico de la aplicación utilizando herramientas, estructuras de datos y patrones de diseño para definir la representación física y lógica de la solución.</p>
+                </div>
+                <div class="detail-column criteria-column">
+                    <h3 class="column-heading">Criterios de Desempeño</h3>
+                    <p>Integrar un reporte técnico sobre el diseño del software utilizando diagramas UML que documente:</p>
+                    <ul class="criteria-list">
+                        <li>La definición de las funcionalidades de la aplicación y su organización en módulos independientes.</li>
+                        <li>La descripción de los pasos que los usuarios seguirán para realizar las diferentes tareas dentro de la aplicación.</li>
+                        <li>La especificación de las reglas y lógica que gobiernan el comportamiento de la aplicación (Reglas del Negocio).</li>
+                        <li>Arquitectura y Patrones de diseño.</li>
+                        <li>La identificación de los componentes y servicios que conforman la aplicación y cómo interactúan entre sí.</li>
+                        <li>La selección de las tecnologías y frameworks que se utilizarán para desarrollar la aplicación.</li>
+                    </ul>
+                </div>
+            </section>
+
+        </main>
+    </div>
+    
+    <footer class="main-footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Mi Proyecto Web. Todos los derechos reservados.</p>
+            <p>Creado por: [🩵 Badillo Lara Janeth Yaruby 🩵]</p>
+            <p>Contacto: <a href="mailto:janethyarubybadillo@gmail.com">janethyarubybadillo@gmail.com</a> | <a href="tel:+524491190534">(449) 119-0534</a></p>
+        </div>
+    </footer>
+    <script src="script.js"></script> 
+</body>
+</html>

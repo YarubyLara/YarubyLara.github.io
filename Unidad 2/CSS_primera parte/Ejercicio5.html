@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 6</title>
+    
+    <style>
+        /* 1. REGLA AGRUPADA (Compartida): Define la fuente y el tamaño para h6 y p */
+        h6, p {
+            font-size: 12px;
+            font-family: Verdana, sans-serif;
+            /* Si definimos un color aquí, será anulado por las reglas individuales siguientes */
+            /* color: black;  <-- Esta línea es opcional y sería anulada */
+            padding: 5px 0;
+        }
+
+        /* 2. REGLA INDIVIDUAL (Específica): Define el color para el párrafo */
+        p {
+            color: #aaaaaa; /* Gris Claro */
+            
+            padding-left: 10px;
+        }
+
+        /* 3. REGLA INDIVIDUAL (Específica): Define el color para el encabezado h6 */
+        h6 {
+            color: blue; /* Azul */
+           
+        }
+    </style>
+</head>
+<body>
+
+    <h6>Título de nivel 6</h6>
+    
+    <p>
+        Parrafo
+    </p>
+
+</body>
+</html>

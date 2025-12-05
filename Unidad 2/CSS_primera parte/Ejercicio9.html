@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estilo en Función del Contexto - Escala de Grises y Negrita</title>
+    
+    <style>
+        /* 1. Estilos Base: Todos los encabezados tienen texto negro y AHORA en negrita */
+        h1, h2, h3, h4, h5, h6 {
+            color: #000000;         /* Texto principal es NEGRO */
+            font-weight: bold;      /* APLICAMOS NEGRITAS a todo el encabezado */
+            padding: 5px;
+            margin-top: 15px;
+            font-family: Arial, sans-serif;
+            /* La línea 'font-weight: normal;' que estaba antes se ha reemplazado por 'bold' */
+        }
+        
+        /* ---------------------------------------------------- */
+        /* REGLAS CONTEXTUALES: Estilo para <em> dentro de cada encabezado */
+        /* ---------------------------------------------------- */
+        
+        /* H1: Gris más claro/débil */
+        h1 em {
+            color: #dddddd; 
+            font-size: 1.2em; 
+            background-color: transparent;
+            font-weight: bold; /* Mantenemos el énfasis en negrita */
+        }
+
+        /* H2: Un poco más oscuro */
+        h2 em {
+            color: #cccccc;
+            font-size: 1.1em;
+            background-color: transparent;
+            font-weight: bold;
+        }
+
+        /* H3: Tono medio-claro */
+        h3 em {
+            color: #bbbbbb;
+            font-size: 1em;
+            background-color: transparent;
+            font-weight: bold;
+        }
+
+        /* H4: Tono medio-oscuro */
+        h4 em {
+            color: #aaaaaa;
+            font-size: 1em;
+            background-color: transparent;
+            font-weight: bold;
+        }
+
+        /* H5: Un poco más oscuro */
+        h5 em {
+            color: #999999;
+            font-size: 0.9em;
+            background-color: transparent;
+            font-weight: bold;
+        }
+
+        /* H6: Gris más oscuro/fuerte (sin llegar a negro) */
+        h6 em {
+            color: #888888;
+            font-size: 0.8em;
+            background-color: transparent;
+            font-weight: bold;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <h1>Titulo de nivel 1 y enfatizamos <em>ESTO</em> </h1>
+    
+    <h2>Titulo de nivel 2 y enfatizamos <em>ESTO</em> </h2>
+    
+    <h3>Titulo de nivel 3 y enfatizamos <em>ESTO</em> </h3>
+    
+    <h4>Titulo de nivel 4 y enfatizamos <em>ESTO</em> </h4>
+    
+    <h5>Titulo de nivel 5 y enfatizamos <em>ESTO</em> </h5>
+    
+    <h6>Titulo de nivel 6 y enfatizamos <em>ESTO</em> </h6>
+
+</body>
+</html>

@@ -1,0 +1,17 @@
+p {
+    border: 1px solid gray;
+    background-color: #f0f0f0;
+    margin: 10px 0;
+}
+.padding-uno {
+    padding: 20px 50px 10px 5px; 
+    background-color: #e6e6ff; 
+}
+.padding-dos {
+    padding: 30px 15px; 
+    background-color: #ffe6e6; 
+}
+.padding-tres {
+    padding: 25px; 
+    background-color: #e6ffe6; 
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>U1 - Entornos de Desarrollo Web</title>
+    <link rel="stylesheet" href="U1_Diseño.css"> 
+</head>
+<body>
+
+<main class="main-content">
+    
+    <a href="index.html" class="back-to-menu-link">
+        <span class="icon-arrow">←</span> Regresar al Menú Principal
+    </a>
+    
+    <div class="content-box">
+        <h2>Entornos de Desarrollo Web: Cliente vs. Servidor</h2>
+        
+        <div class="category-tags">
+            <span class="tag">Unidad 1</span>
+            <span class="tag">Arquitectura</span>
+            <span class="tag">Cliente-Servidor</span>
+        </div>
+
+        <p>Los entornos de desarrollo web se dividen fundamentalmente en dos capas, cada una con su propio conjunto de tecnologías y responsabilidades.</p>
+        
+
+        <hr>
+
+        <section class="client-tools">
+            <h3>1. Herramientas del Lado del Cliente (Front-end)</h3>
+            
+            <p>Son aquellas tecnologías que se ejecutan **directamente en el navegador del usuario**. Se encargan de la **interfaz** y de la interacción que ve el usuario.</p>
+            <p>Ejemplos incluyen: **HTML**, **CSS**, **JavaScript** y frameworks front-end (como React, Angular, Vue).</p>
+
+            <h4>Ventajas:</h4>
+            <ul>
+                <li>Ofrecen una experiencia de usuario más **interactiva y dinámica**.</li>
+                <li>**Reducen la carga del servidor**, ya que parte del procesamiento ocurre en el navegador del cliente.</li>
+                <li>Permiten **visualización inmediata de cambios** (ejemplo con Live Server).</li>
+                <li>Son **independientes del sistema operativo**, siempre que exista un navegador compatible.</li>
+            </ul>
+
+            <h4>Desventajas:</h4>
+            <ul>
+                <li>**Dependencia del navegador:** No todos soportan las mismas características ni las implementan de igual forma.</li>
+                <li>**Menor seguridad**, ya que el código es visible y potencialmente manipulable por el usuario.</li>
+                <li>Puede afectar el **rendimiento del dispositivo** si el cliente tiene hardware limitado.</li>
+                <li>Dificultad para mantener **compatibilidad** entre distintos navegadores y versiones (Cross-browser compatibility).</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section class="server-tools">
+            <h3>2. Herramientas del Lado del Servidor (Back-end)</h3>
+            
+            <p>Se ejecutan en el **servidor web** y se encargan de la **lógica de negocio**, la gestión de datos y la generación de contenido dinámico antes de enviarlo al cliente.</p>
+            <p>Ejemplos incluyen lenguajes y entornos como: **PHP**, **Node.js**, **Python** (Django, Flask), **Java** (Spring), **Ruby on Rails**.</p>
+
+            <h4>Ventajas:</h4>
+            <ul>
+                <li>**Mayor seguridad**, ya que el código fuente y la lógica permanecen ocultos en el servidor.</li>
+                <li>Permite **conexión directa con bases de datos** y sistemas externos.</li>
+                <li>Genera **contenido dinámico** y personalizado, adaptado a cada usuario y sus permisos.</li>
+                <li>**Escalabilidad:** Se puede distribuir la carga entre varios servidores para manejar más tráfico.</li>
+            </ul>
+
+            <h4>Desventajas:</h4>
+            <ul>
+                <li>Requiere **mayor consumo de recursos** del servidor (CPU, RAM).</li>
+                <li>Mayor **complejidad en la configuración** y el mantenimiento del entorno.</li>
+                <li>**Dependencia de la conexión a Internet:** Si el servidor experimenta una caída, el sistema deja de estar disponible.</li>
+            </ul>
+        </section>
+
+    </div>
+</main>
+
+</body>
+</html>

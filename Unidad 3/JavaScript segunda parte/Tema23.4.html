@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Ejercicio 4</title>
+</head>
+<body>
+<h2>Tema 23</h2>
+<script>
+let palabra = prompt("Ingresa una palabra:");
+let invertida = palabra.split('').reverse().join('');
+if (palabra.toLowerCase() === invertida.toLowerCase()) {
+  document.write("La palabra '" + palabra + "' es un palíndromo.");
+} else {
+  document.write("La palabra '" + palabra + "' NO es un palíndromo.");
+}
+</script>
+</body>
+</html>

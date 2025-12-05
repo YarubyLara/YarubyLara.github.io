@@ -1,0 +1,256 @@
+/* --- index.css / Conclu.css: CÓDIGO FINAL LIMPIO Y CON ANCHO CORREGIDO --- */
+
+:root {
+    /* Variables de Paleta */
+    --color-fondo: #0f0f1a;
+    --color-sidebar: #1a1a2e;
+    --color-texto-claro: #e0e0f0;
+    --color-acento: #00bcd4;
+    --color-acento-hover: #0097a7;
+    --color-separador: #2a2a47;
+    --color-hover-bg: #22223b;
+    --header-height: 60px;
+
+    /* Tipografía */
+    --font-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-principal);
+    background-color: var(--color-fondo);
+    color: var(--color-texto-claro);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* --- Encabezado Principal --- */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    height: var(--header-height);
+    background-color: var(--color-sidebar);
+    border-bottom: 1px solid var(--color-separador);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    flex-shrink: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 1.6em;
+    font-weight: 700;
+    color: var(--color-acento);
+}
+
+.header-title h1 {
+    font-size: 1.2em;
+    font-weight: 600;
+    color: var(--color-texto-claro);
+    margin: 0;
+}
+
+.header-title p {
+    font-size: 0.75em;
+    color: #a0a0c0;
+    margin: 0;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+}
+
+.search-box input {
+    padding: 6px 12px;
+    border: 1px solid var(--color-separador);
+    border-radius: 6px;
+    background-color: var(--color-fondo);
+    color: var(--color-texto-claro);
+    margin-right: 8px;
+    transition: border-color 0.3s;
+}
+
+.search-box input:focus {
+    border-color: var(--color-acento);
+    outline: none;
+}
+
+.search-box button {
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--color-acento);
+    color: var(--color-sidebar);
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.search-box button:hover {
+    background-color: var(--color-acento-hover);
+}
+
+/* --- Contenedor Principal (Flexbox) --- */
+.container {
+    display: flex;
+    flex-grow: 1;
+}
+
+
+
+/* Estilo para el elemento activo */
+.submenu-item.active a {
+    background-color: var(--color-separador); 
+    border-left: 3px solid var(--color-acento);
+    font-weight: 600;
+    color: white;
+}
+
+/* --- Contenido Principal --- */
+.main-content {
+    flex-grow: 1;
+    /* 💥 CORRECCIÓN DE ANCHO: Reducimos el padding lateral para que el contenido se extienda */
+    padding: 40px 20px; /* Reducido de 60px a 20px */
+    overflow-y: auto;
+}
+
+/* Estilo para la clase general de contenido (usada en Index) */
+.content-box {
+    /* Evita el error "empty ruleset" y asegura el 100% de ancho */
+    width: 100%; 
+    max-width: none;
+}
+
+/* Estilo para la clase específica de la página de Conclusión */
+.conclusion-section {
+    /* Asegura que la conclusión se extienda al 100% del espacio disponible */
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+
+.content-box h2, .page-title {
+    color: var(--color-acento);
+    font-size: 2.2em;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.content-box p, .conclusion-block p, .subtitle {
+    line-height: 1.7;
+    margin-bottom: 20px;
+    color: #c0c0d0;
+}
+
+.category-tags .tag {
+    display: inline-block;
+    background-color: var(--color-separador);
+    color: var(--color-acento);
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.75em;
+    margin-right: 8px;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+/* --- Contenido Detallado (Conceptos Generales) --- */
+.main-content h3, .block-heading {
+    color: var(--color-acento);
+    font-size: 1.6em;
+    margin-top: 35px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid var(--color-separador);
+    padding-bottom: 8px;
+    font-weight: 600;
+}
+
+.main-content ul {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 25px;
+}
+
+.main-content ul li {
+    margin-bottom: 8px;
+    padding-left: 20px;
+    position: relative;
+    color: #c0c0d0;
+}
+
+.main-content ul li::before {
+    content: '→'; 
+    color: var(--color-acento);
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+}
+
+/* Estilo para listas de definiciones */
+.main-content dt {
+    color: var(--color-acento);
+    font-size: 1.1em;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.main-content dd {
+    margin-left: 20px;
+    margin-bottom: 15px;
+    color: #c0c0d0;
+}
+
+
+
+
+/* --- Estilo para el Botón de Regreso --- */
+.back-to-menu-link { 
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    
+    background-color: #2a2a4a;
+    color: #e0e0e0;
+    border: 2px solid #00bcd4;
+    border-radius: 8px;
+    
+    padding: 5px 10px;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: bold;
+    
+    margin-bottom: 30px;
+    transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.back-to-menu-link:hover {
+    background-color: #333d51;
+    border-color: #0097a7;
+    color: #00bcd4;
+}
+
+.back-to-menu-link .icon-arrow {
+    font-size: 1.2em;
+    line-height: 1;
+}
+
+/* --- Estilo para la imagen del avatar --- */
+.manz-avatar {
+    height: 120%; 
+    width: auto;
+    display: block;
+    position: absolute;
+    bottom: 0;
+    right: 40px;
+}

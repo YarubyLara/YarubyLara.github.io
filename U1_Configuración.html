@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>U1 - Configuración del Entorno de Desarrollo</title>
+    <link rel="stylesheet" href="U1_Diseño.css"> 
+</head>
+<body>
+
+<main class="main-content">
+    
+    <a href="index.html" class="back-to-menu-link">
+        <span class="icon-arrow">←</span> Regresar al Menú Principal
+    </a>
+    
+    <div class="content-box">
+        <h2>Configuración del Entorno de Desarrollo de Software</h2>
+        
+        <div class="category-tags">
+            <span class="tag">Unidad 1</span>
+            <span class="tag">Herramientas</span>
+            <span class="tag">VS Code</span>
+        </div>
+
+        <section class="setup-step">
+            <h3>1. Elección e Instalación del Editor de Código</h3>
+            
+            <p>Se recomienda **Visual Studio Code (VS Code)** porque es una herramienta potente que cumple con varios requisitos esenciales:</p>
+            <ul>
+                <li>Es **ligero** y de **rápido rendimiento**.</li>
+                <li>Es completamente **gratuito**.</li>
+                <li>Es **multiplataforma** (funciona en Windows, macOS y Linux).</li>
+                <li>Cuenta con una **gran cantidad de extensiones y plugins**.</li>
+            </ul>
+            <p>Se descarga desde la <a href="https://code.visualstudio.com/" target="_blank">página oficial</a> y se instala sin complicaciones.</p>
+            
+            <p>Otros editores posibles son Sublime Text, Notepad++ o Atom, pero a lo largo del curso nos centraremos en VS Code.</p>
+            
+        </section>
+
+        <hr>
+
+        <section class="setup-step">
+            <h3>2. Instalación de Extensiones Esenciales en VS Code</h3>
+            
+            <p>Dentro del apartado de extensiones (generalmente en el panel lateral izquierdo), se sugieren las siguientes para optimizar el flujo de trabajo:</p>
+            
+            <dl>
+                <dt><strong>Live Server:</strong></dt>
+                <dd>Crea un servidor local en tiempo real para **visualizar los cambios** del proyecto de manera automática en el navegador. Esencial para ver tus resultados instantáneamente.</dd>
+                
+                <dt><strong>HTML Snippets:</strong></dt>
+                <dd>Facilita la escritura de etiquetas HTML comunes mediante atajos.</dd>
+                
+                <dt><strong>CSS Snippets:</strong></dt>
+                <dd>Ofrece atajos para escribir código CSS más rápido y con menos errores.</dd>
+                
+                <dt><strong>JavaScript (Snippets Pack):</strong></dt>
+                <dd>Proporciona fragmentos de código predefinidos para agilizar la programación en JS.</dd>
+            </dl>
+        </section>
+
+        <hr>
+
+        <section class="setup-step">
+            <h3>3. Creación del Espacio de Trabajo</h3>
+            <ol>
+                <li>Se crea una carpeta principal en la computadora llamada, por ejemplo, **`Desarrollo Web`**.</li>
+                <li>Desde VS Code, se abre esta carpeta usando el menú **Archivo → Abrir Carpeta** (File → Open Folder).</li>
+                <li>Dentro de ella, se comienza a generar los archivos del proyecto, como **`index.html`** para el documento base.</li>
+            </ol>
+            
+        </section>
+
+        <hr>
+
+        <section class="setup-step">
+            <h3>4. Estructura Básica del Proyecto (HTML5)</h3>
+            <p>Al crear el archivo `index.html`, VS Code permite generar automáticamente la estructura mínima de HTML5 usando la extensión <code>!</code> (símbolo de exclamación) o <code>html:5</code>, que incluye las siguientes etiquetas esenciales:</p>
+            <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Mi Título&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hola Mundo&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+            </pre>
+            <p>Una vez guardados los cambios, puedes usar **Live Server** (clic derecho en el archivo) para visualizar el resultado en el navegador de manera inmediata.</p>
+        </section>
+
+        <hr>
+
+        <section class="setup-step">
+            <h3>5. Recursos de Apoyo y Documentación Recomendada</h3>
+            <p>Es fundamental consultar estos recursos y guardarlos en marcadores para tener la información más actualizada y precisa:</p>
+            <ul>
+                <li><strong><a href="https://developer.mozilla.org/es/" target="_blank">MDN Web Docs</a> (Mozilla Developer Network):</strong> La documentación oficial y más completa de HTML, CSS y JavaScript. Es la fuente primaria de consulta.</li>
+                <li><strong><a href="https://caniuse.com/" target="_blank">Can I Use</a> (caniuse.com):</strong> Herramienta esencial para verificar la **compatibilidad** de etiquetas y propiedades en distintos navegadores (Chrome, Firefox, Safari, etc.).</li>
+                <li><strong><a href="https://www.w3.org/" target="_blank">W3C (World Wide Web Consortium)</a>:</strong> El organismo internacional que se encarga de **estandarizar** las tecnologías web.</li>
+            </ul>
+        </section>
+
+    </div>
+</main>
+
+</body>
+</html>

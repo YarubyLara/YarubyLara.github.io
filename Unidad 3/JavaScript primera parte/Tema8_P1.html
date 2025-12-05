@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tema 8</title>
+</head>
+
+<script>
+let n1 = parseInt(prompt("Ingrese el primer número (distinto):"));
+let n2 = parseInt(prompt("Ingrese el segundo número (distinto):"));
+let n3 = parseInt(prompt("Ingrese el tercer número (distinto):"));
+
+document.write("<h2>Mayor de Tres Números</h2>");
+document.write("<p>Números ingresados: " + n1 + ", " + n2 + ", " + n3 + "</p>");
+
+let mayor;
+
+if (n1 > n2 && n1 > n3) {
+    mayor = n1;
+} else if (n2 > n3) {
+    mayor = n2;
+} else {
+    mayor = n3;
+}
+
+document.write("<h3>El número mayor es: " + mayor + "</h3>");
+</script>

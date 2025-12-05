@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 19</title>
+    
+    <style>
+        /* ------------------------------------------- */
+        /* Estilos de Estructura del Editor (Interfaz) */
+        /* ------------------------------------------- */
+        body {
+            /* IMPORTANTE: Eliminar márgenes para que el body inicie en el borde superior */
+            margin: 0; 
+            font-family: Arial, sans-serif;
+            background-color: white; /* Color base fuera del body de la ejecución */
+        }
+        
+        /* Estructura de la ventana y pestañas (para replicar la imagen) */
+        .editor-window {
+            border: 1px solid #AAA;
+            margin: 20px auto; 
+            max-width: 800px;
+        }
+        .tabs-bar { display: flex; background-color: #E0E0E0; padding-top: 5px; border-bottom: 1px solid #AAA; }
+        .tab { padding: 5px 15px; border: 1px solid #AAA; border-bottom: none; margin-left: 2px; border-radius: 4px 4px 0 0; background-color: #DDD; color: #444; font-size: 14px; }
+        .tab-execution { flex-grow: 1; background-color: #C0C0C0; padding: 5px 15px; font-size: 14px; font-weight: bold; color: #444; border-radius: 4px 4px 0 0; }
+        .page-content-wrapper { 
+            min-height: 200px; 
+            margin-top: -1px; 
+            background-color: white;
+            /* Fija la altura del contenedor y permite el scroll, replicando la ventana de la imagen */
+            max-height: 400px; 
+            overflow-y: scroll;
+        }
+
+        /* ------------------------------------------- */
+        /* SOLUCIÓN AL PROBLEMA DE FONDO (BACKGROUND) */
+        /* ------------------------------------------- */
+        
+        .page-content-wrapper {
+            /* 1. Definir la imagen de fondo */
+            background-image: url(fondo.jpg); 
+
+            /* 2. No repetir la imagen */
+            background-repeat: no-repeat;
+
+            /* 3. Inicializar y probar background-attachment */
+            
+            /* Valor Inicial: La imagen se desplaza (scroll) con el contenido. */
+            background-attachment: scroll; 
+            
+            /* Para probar con 'fixed', cambie la línea superior por la siguiente: */
+            /* background-attachment: fixed; */ 
+            
+            /* Propiedades adicionales para la imagen: */
+            background-position: top center; /* Posiciona la imagen en el centro superior */
+            background-size: auto;
+        }
+        
+        .texto-largo {
+            padding: 10px;
+            /* Estilo para el texto */
+            font-size: 1.2em;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="editor-window">
+        <div class="tabs-bar">
+            <div class="tab">pagina.html</div>
+            <div class="tab">estilos.css</div>
+            <div class="tab-execution">Ejecución de la página</div>
+        </div>
+
+        <div class="page-content-wrapper">
+            
+            <div class="texto-largo">
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+                Esto es una prueba de texto.<br>
+            </div>
+            
+        </div>
+    </div>
+
+</body>
+</html>

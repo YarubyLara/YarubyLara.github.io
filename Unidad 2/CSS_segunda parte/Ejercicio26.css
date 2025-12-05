@@ -1,0 +1,10 @@
+a {
+    color: blue;
+    font-size: 16px; 
+    padding: 0px; 
+    text-decoration: underline; 
+}
+a:hover {
+    font-size: 20px; 
+    background-color: yellow; 
+}

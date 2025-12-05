@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tema 4</title>
+</head>
+<body>
+    <h1>Datos del Usuario</h1>
+    <div id="datosUsuario">Esperando datos...</div>
+</body>
+</html>
+
+<script>
+let nombreUsuario = prompt("Por favor, introduce tu nombre de usuario:");
+let emailUsuario = prompt("Por favor, introduce tu dirección de correo electrónico:");
+const divDatos = document.getElementById("datosUsuario");
+
+if (nombreUsuario && emailUsuario) {
+    
+    divDatos.innerHTML = `
+        <p>✅ Nombre: ${nombreUsuario}</p>
+        <p>📧 Email: ${emailUsuario}</p>
+    `;
+} else {
+    divDatos.innerHTML = "<p style='color: red;'>❌ Entrada cancelada o datos vacíos.</p>";
+}
+</script>

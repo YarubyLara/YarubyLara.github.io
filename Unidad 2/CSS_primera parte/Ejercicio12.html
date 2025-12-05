@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 13</title>
+    
+    <style>
+        /* Estilos generales para el cuerpo de la página y el contenedor principal */
+        body {
+            font-family: Arial, sans-serif;
+            /* Contenedor principal para simular el área de ejecución */
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 0;
+            border: none; /* Quitamos el borde del body */
+        }
+
+        /* -------------------------------------- */
+        /* ESTILOS PARA LA BARRA DE NAVEGACIÓN FICTICIA */
+        /* -------------------------------------- */
+        #barra-simulacion {
+            background-color: #EFEFEF;
+            border: 1px solid #B0B0B0;
+            border-bottom: none;
+            display: flex; /* Para poner las pestañas en línea */
+            padding: 0;
+            margin-bottom: -1px; /* Para que el borde de la barra toque el contenido */
+            width: 100%;
+        }
+        
+        /* Estilo para cada pestaña */
+        .pestaña {
+            border: 1px solid #B0B0B0;
+            padding: 5px 15px;
+            margin-right: 5px;
+            font-size: 13px;
+            cursor: pointer;
+            color: #555;
+            background-color: #F8F8F8;
+            border-bottom: none;
+            border-top-left-radius: 5px;
+            border-top-right-radius: 5px;
+            font-weight: bold;
+        }
+
+        /* Estilo para la pestaña activa (Ejecución de la página) */
+        .pestaña.activa {
+            background-color: white;
+            border-bottom: 1px solid white; /* Simula que la pestaña está abierta */
+        }
+        
+        /* -------------------------------------- */
+        /* ESTILOS DEL CONTENIDO PRINCIPAL (EL ENUNCIADO DEL PROBLEMA) */
+        /* -------------------------------------- */
+
+        #contenedor-principal {
+             border: 1px solid #B0B0B0; /* Borde del contenido */
+             padding: 0;
+             width: 100%;
+        }
+
+        /* 1. DEFINICIÓN DEL ESTILO DE ID: #cabecera */
+        #cabecera {
+            background-color: #EEEEEE;
+            border-bottom: 1px solid #ccc;
+            padding: 5px 15px;
+        }
+
+        #cabecera h1 {
+            font-family: 'Times New Roman', serif; 
+            text-decoration: underline; 
+            color: #444444; 
+            font-size: 24px;
+            font-weight: bold;
+            margin: 5px 0;
+        }
+
+        /* 2. DEFINICIÓN DEL ESTILO DE ID: #cuerpo */
+        #cuerpo {
+            padding: 15px;
+            background-color: #FFFFFF;
+        }
+
+        #cuerpo p {
+            font-size: 14px;
+            color: #333333;
+            line-height: 1.4;
+        }
+
+        /* 3. DEFINICIÓN DEL ESTILO DE ID: #pie */
+        #pie {
+            background-color: #EEEEEE;
+            color: #FFA500; /* Naranja/Ámbar */
+            text-align: center;
+            font-weight: bold;
+            padding: 8px;
+            border-top: 1px solid #ccc;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    
+    <div id="barra-simulacion">
+        <div class="pestaña">pagina.html</div>
+        <div class="pestaña">estilos.css</div>
+        <div class="pestaña activa">Ejecución de la página</div>
+    </div>
+
+    <div id="contenedor-principal">
+        
+        <div id="cabecera">
+            <h1>Gestor de base de datos MySQL</h1>
+        </div>
+        
+        <div id="cuerpo">
+            <p>
+                SQL, Structure Query Language (Lenguaje de Consulta Estructurado) es un lenguaje de programación para trabajar con 
+                base de datos relacionales como MySQL, Oracle, etc.
+            </p>
+            <p>
+                MySQL es un interpretador de SQL, es un servidor de base de datos.
+            </p>
+            <p>
+                MySQL permite crear base de datos y tablas, insertar datos, modificarlos, eliminarlos, ordenarlos, hacer consultas y 
+                realizar muchas operaciones, etc., resumiendo: administrar bases de datos.
+            </p>
+        </div>
+        
+        <div id="pie">
+            Tutorial de MySQL
+        </div>
+        
+    </div>
+    
+</body>
+</html>

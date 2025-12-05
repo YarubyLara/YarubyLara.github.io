@@ -1,0 +1,396 @@
+/* --- index.css: CSS COMPLETO EN DARK MODE CON ACENTOS CIAN --- */
+
+/* --- COLORES DEFINIDOS (Paleta Cian y Dark Mode) --- */
+:root {
+    /* Variables de color para el tema oscuro */
+    --bg-dark: #121212; /* Fondo principal muy oscuro */
+    --bg-sidebar: #1e1e1e; /* Fondo de sidebar, header y cajas */
+    --text-light: #f0f0f0; /* Texto principal claro */
+    --text-secondary: #aaaaaa; /* Texto de párrafos y secundario */
+    --primary-color: #00bcd4; /* CIAN/TURQUESA para acentos, títulos y enlaces */
+    --hover-bg: #2a2a2a; /* Fondo para elementos al pasar el mouse */
+    --active-bg: #3700b3; /* Azul oscuro/Morado oscuro para el elemento activo del menú (como en la captura) */
+    --header-height: 80px; 
+    --border-color: #333333; /* Líneas de separación */
+}
+
+/* --- RESET BÁSICO --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    min-height: 100vh;
+}
+
+/* --- ENCABEZADO PRINCIPAL --- */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    height: var(--header-height);
+    background-color: var(--bg-sidebar);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--text-light);
+    background-color: var(--active-bg); /* Botón 'MENU' en morado oscuro */
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+.header-title h1 {
+    font-size: 1.8em;
+    margin-bottom: 0;
+    color: var(--primary-color); /* Título en cian */
+}
+
+.header-title p {
+    font-size: 0.8em;
+    color: #ccc;
+    margin: 0;
+}
+
+/* --- BARRA DE BÚSQUEDA (LUPA) --- */
+.search-box {
+    display: flex;
+    align-items: center;
+    background-color: var(--hover-bg);
+    padding: 5px 10px;
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+}
+
+.search-icon {
+    color: var(--primary-color);
+    margin-right: 8px;
+}
+
+.search-box input {
+    padding: 5px 0 5px 0;
+    border: none;
+    background: none;
+    color: var(--text-light);
+    outline: none;
+    width: 200px;
+}
+
+.search-box input::placeholder {
+    color: var(--text-secondary);
+}
+
+/* Ocultamos el botón original */
+.search-box button {
+    display: none; 
+}
+
+
+/* --- CONTENEDOR PRINCIPAL (Flexbox) --- */
+.container {
+    display: flex;
+    /* Ajuste de altura para dejar espacio al footer */
+    min-height: calc(100vh - var(--header-height) - 60px); 
+}
+
+/* --- MENÚ LATERAL (SIDEBAR) --- */
+.sidebar {
+    width: 280px; 
+    background-color: var(--bg-sidebar);
+    padding: 20px 0;
+    
+    /* PROPIEDADES CLAVE PARA EL SCROLLBAR */
+    height: calc(100vh - var(--header-height)); 
+    overflow-y: auto; 
+    position: sticky; /* Para que se quede fijo en la parte superior */
+    top: 0;
+    /* FIN PROPIEDADES CLAVE */
+    
+    border-right: 1px solid var(--border-color);
+    flex-shrink: 0;
+}
+
+.menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-item {
+    margin-bottom: 5px;
+}
+
+.menu-item a {
+    display: block;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: var(--text-light);
+    transition: background-color 0.2s;
+    font-size: 0.95em;
+}
+
+.menu-item a:hover {
+    background-color: var(--hover-bg);
+}
+
+.menu-item.section-title {
+    color: var(--primary-color); /* Títulos de sección en cian */
+    padding: 10px 20px;
+    font-size: 0.8em;
+    text-transform: uppercase;
+    margin-top: 15px;
+    font-weight: bold;
+    border-top: 1px solid var(--border-color);
+}
+
+.submenu {
+    list-style: none;
+    padding-left: 0;
+}
+
+.submenu-item a {
+    padding-left: 40px; 
+    font-weight: normal;
+    font-size: 0.9em;
+    color: var(--text-secondary);
+}
+
+.submenu-item a:hover {
+    color: var(--primary-color);
+    background-color: var(--hover-bg);
+}
+
+/* Estilo para el elemento activo */
+.submenu-item.active a, .menu-item.active a {
+    background-color: var(--active-bg); 
+    border-left: 3px solid var(--primary-color);
+    padding-left: 37px; 
+    color: white;
+    font-weight: bold;
+}
+
+/* --- CONTENIDO PRINCIPAL --- */
+.main-content {
+    flex-grow: 1; 
+    padding: 40px;
+    overflow-y: auto;
+    background-color: var(--bg-dark);
+}
+
+/* Estilos de la Sección Hero */
+/* Estilos de la Sección Hero (Parte superior con título grande) */
+.hero-section {
+    position: relative;
+    height: 300px; 
+    margin: -40px; 
+    margin-bottom: 40px; 
+    
+    /* MODIFICACIÓN CLAVE: Restauramos la imagen de fondo */
+    background-image: url('html.webp'); /* <-- ¡Asegúrate de que esta ruta sea correcta! */
+    background-color: var(--hover-bg); /* Sólido de reserva si la imagen falla */
+
+    background-size: cover; /* Asegura que la imagen cubra todo el espacio */
+    background-position: center; /* Centra la imagen */
+    background-repeat: no-repeat; 
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+    /* Capa semitransparente oscura para que el texto resalte */
+    box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.4); 
+    border-radius: 5px;
+}
+
+/* Ajustes de color para el texto sobre la imagen */
+.hero-title {
+    color: var(--text-light); /* Título en blanco para contraste sobre la imagen oscura */
+    font-size: 2.5em;
+}
+
+.hero-subtitle {
+    color: var(--primary-color); /* Subtítulo en cian para acento */
+    font-size: 1.1em;
+}
+
+/* Estilos para las Secciones de Información */
+.info-section {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.info-box {
+    background-color: var(--bg-sidebar); 
+    padding: 20px;
+    border-radius: 8px;
+    flex: 1;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.section-heading, .column-heading {
+    color: var(--primary-color); /* Cian */
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+}
+
+/* Diseño para Funciones, Capacidades y Criterios (Grid) */
+.details-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.detail-column {
+    background-color: var(--bg-sidebar); 
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.criteria-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.criteria-list li {
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 20px;
+    font-size: 0.95rem;
+}
+
+.criteria-list li::before {
+    content: "•";
+    color: var(--primary-color); /* Cian */
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+    position: absolute;
+    left: 0;
+}
+
+/* Sección de Llamada a la Acción (CTA) */
+.cta-section {
+    margin: 40px -40px -40px; 
+    text-align: center;
+    padding-bottom: 40px;
+}
+
+.cta-background {
+    padding: 50px 0;
+    background-color: var(--hover-bg);
+    border-radius: 5px;
+}
+
+.email-link {
+    color: var(--primary-color); 
+    font-weight: bold;
+}
+
+/* --- PIE DE PÁGINA (AÑADIDO) --- */
+.main-footer {
+    background-color: var(--bg-sidebar);
+    color: var(--text-secondary);
+    text-align: center;
+    padding: 20px 0;
+    border-top: 1px solid var(--border-color);
+    font-size: 0.9em;
+}
+
+.footer-content p {
+    margin: 5px 0;
+}
+
+.main-footer a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.main-footer a:hover {
+    text-decoration: underline;
+}
+
+/* --- ESTILOS ESPECÍFICOS PARA LA PÁGINA DE CONCLUSIONES --- */
+
+.conclusion-section {
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.back-button {
+    display: inline-block;
+    padding: 10px 15px;
+    margin-bottom: 30px;
+    background-color: var(--active-bg); /* Azul/Morado oscuro */
+    color: var(--text-light);
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+    font-size: 0.9em;
+}
+
+.back-button:hover {
+    background-color: #4a00e0;
+}
+
+.page-title {
+    color: var(--primary-color); /* Título principal en cian */
+    font-size: 2.8em;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: var(--text-secondary);
+    font-style: italic;
+    margin-bottom: 40px;
+    font-size: 1.1em;
+}
+
+.conclusion-block {
+    background-color: var(--bg-sidebar); /* Fondo de caja sutilmente diferente */
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.block-heading {
+    color: var(--primary-color); /* Encabezados de bloque en cian */
+    font-size: 1.6em;
+    margin-bottom: 15px;
+    border-left: 4px solid var(--primary-color);
+    padding-left: 10px;
+}
+
+.conclusion-block p {
+    line-height: 1.7;
+    color: var(--text-light);
+}
+
+.conclusion-block p strong, .conclusion-block p b {
+    color: var(--primary-color); /* Resaltar palabras clave en cian */
+    font-weight: bold;
+}
+
+.final-statement {
+    text-align: center;
+    font-size: 1.3em;
+    font-style: italic;
+    background-color: var(--active-bg); /* Fondo Morado oscuro para la declaración final */
+    color: var(--text-light);
+    padding: 30px;
+}

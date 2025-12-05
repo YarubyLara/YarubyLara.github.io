@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tema 9</title>
+</head>
+
+<script>
+let val1 = parseInt(prompt("Ingrese el primer valor:"));
+let val2 = parseInt(prompt("Ingrese el segundo valor:"));
+let val3 = parseInt(prompt("Ingrese el tercer valor:"));
+
+document.write("<h2>Operación Condicional con Igualdad</h2>");
+document.write("<p>Valores ingresados: " + val1 + ", " + val2 + ", " + val3 + "</p>");
+
+if (val1 == val2 && val2 == val3) {
+    let resultado = (val1 + val2) * val3;
+    document.write("<h3>✅ Los tres valores son iguales.</h3>");
+    document.write("<p>Resultado de (v1 + v2) * v3: " + resultado + "</p>");
+} else {
+    document.write("<h3>❌ Los valores no son todos iguales. No se realiza la operación.</h3>");
+}
+</script>

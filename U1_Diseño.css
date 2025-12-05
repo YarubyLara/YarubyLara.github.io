@@ -1,0 +1,324 @@
+:root {
+    /* Nueva Paleta de Colores más moderna y sutil */
+    --color-fondo: #0f0f1a;        /* Fondo muy oscuro y profundo */
+    --color-sidebar: #1a1a2e;      /* Fondo del menú (un poco más claro) */
+    --color-texto-claro: #e0e0f0;  /* Texto principal */
+    --color-acento: #00bcd4;       /* Un cian brillante para acentos */
+    --color-acento-hover: #0097a7; /* Tono de acento al pasar el ratón */
+    --color-separador: #2a2a47;    /* Líneas divisorias sutiles */
+    --color-hover-bg: #22223b;     /* Fondo sutil al pasar el ratón */
+    --header-height: 60px;         /* Altura del encabezado más baja */
+
+    /* Tipografía */
+    --font-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-principal);
+    background-color: var(--color-fondo);
+    color: var(--color-texto-claro);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* --- Encabezado Principal --- */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    height: var(--header-height);
+    background-color: var(--color-sidebar);
+    border-bottom: 1px solid var(--color-separador);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    flex-shrink: 0;
+    z-index: 10; /* Para asegurar que está por encima del contenido */
+}
+
+.logo {
+    font-size: 1.6em;
+    font-weight: 700;
+    color: var(--color-acento);
+}
+
+.header-title h1 {
+    font-size: 1.2em;
+    font-weight: 600;
+    color: var(--color-texto-claro);
+    margin: 0;
+}
+
+.header-title p {
+    font-size: 0.75em;
+    color: #a0a0c0;
+    margin: 0;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+}
+
+.search-box input {
+    padding: 6px 12px;
+    border: 1px solid var(--color-separador);
+    border-radius: 6px;
+    background-color: var(--color-fondo);
+    color: var(--color-texto-claro);
+    margin-right: 8px;
+    transition: border-color 0.3s;
+}
+
+.search-box input:focus {
+    border-color: var(--color-acento);
+    outline: none;
+}
+
+.search-box button {
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--color-acento);
+    color: var(--color-sidebar);
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.search-box button:hover {
+    background-color: var(--color-acento-hover);
+}
+
+/* --- Contenedor Principal (Flexbox) --- */
+.container {
+    display: flex;
+    flex-grow: 1;
+}
+
+/* --- Menú Lateral (Sidebar) --- */
+.sidebar {
+    width: 280px; /* Un poco más estrecho */
+    background-color: var(--color-sidebar);
+    padding: 20px 0;
+    overflow-y: auto;
+    border-right: 1px solid var(--color-separador);
+    flex-shrink: 0;
+}
+
+.menu ul {
+    list-style: none;
+}
+
+.menu-item {
+    margin-bottom: 2px;
+}
+
+.menu-item a {
+    display: flex; /* Para alinear ícono y texto */
+    align-items: center;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: var(--color-texto-claro);
+    transition: background-color 0.2s, color 0.2s;
+    font-size: 0.9em;
+    border-left: 3px solid transparent; /* Para el indicador de activo */
+}
+
+.menu-item a .icon {
+    margin-right: 10px;
+    font-size: 1.1em;
+}
+
+.menu-item a:hover {
+    background-color: var(--color-hover-bg);
+    color: var(--color-texto-claro);
+}
+
+.menu-item.section-title {
+    color: #9999c0;
+    padding: 15px 20px 5px; /* Más espacio vertical */
+    font-size: 0.75em;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.submenu {
+    list-style: none;
+    padding-left: 0;
+}
+
+.submenu-item a {
+    padding: 8px 20px 8px 40px; /* Mayor indentación */
+    font-weight: 400;
+    font-size: 0.9em;
+}
+
+/* Estilo para el elemento activo */
+.submenu-item.active a {
+    background-color: var(--color-separador); /* Fondo más oscuro para activo */
+    border-left: 3px solid var(--color-acento);
+    font-weight: 600;
+    color: white;
+}
+
+/* --- Contenido Principal --- */
+.main-content {
+    flex-grow: 1;
+    padding: 40px 60px;
+    overflow-y: auto;
+}
+
+.content-box {
+    max-width: 900px; /* Limita el ancho para mejor lectura */
+    margin: 0 auto;
+}
+
+.content-box h2 {
+    color: var(--color-acento);
+    font-size: 2.2em;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.content-box p {
+    line-height: 1.7;
+    margin-bottom: 20px;
+    color: #c0c0d0;
+}
+
+.category-tags .tag {
+    display: inline-block;
+    background-color: var(--color-separador);
+    color: var(--color-acento);
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.75em;
+    margin-right: 8px;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+/* --- Contenido Detallado (Conceptos Generales) --- */
+.main-content h3 {
+    color: var(--color-acento);
+    font-size: 1.6em;
+    margin-top: 35px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid var(--color-separador);
+    padding-bottom: 8px;
+    font-weight: 600;
+}
+
+.main-content ul {
+    list-style: none; /* Quitamos las viñetas por defecto */
+    padding-left: 0;
+    margin-bottom: 25px;
+}
+
+.main-content ul li {
+    margin-bottom: 8px;
+    padding-left: 20px;
+    position: relative;
+    color: #c0c0d0;
+}
+
+.main-content ul li::before {
+    content: '→'; /* Símbolo moderno como viñeta */
+    color: var(--color-acento);
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+}
+
+/* Estilo para listas de definiciones */
+.main-content dt {
+    color: var(--color-acento);
+    font-size: 1.1em;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.main-content dd {
+    margin-left: 20px;
+    margin-bottom: 15px;
+    color: #c0c0d0;
+}
+
+/* --- Pie de Página (Footer) --- */
+.main-footer {
+    background-color: #000000;
+    color: var(--color-texto-claro);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    flex-shrink: 0;
+    border-top: 1px solid var(--color-separador);
+}
+
+.main-footer p {
+    font-size: 0.8em;
+    margin: 0;
+    color: #a0a0c0;
+}
+
+.main-footer a {
+    color: var(--color-acento);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+/* --- Estilo para el Botón de Regreso (Añadir al inicio del contenido) --- */
+
+.back-to-menu-link { 
+    display: inline-flex; /* Usar inline-flex para que ocupe solo el espacio necesario y permita centrar items */
+    align-items: center; /* Centra el texto y la flecha verticalmente */
+    gap: 8px; /* Espacio entre la flecha y el texto */
+    
+    background-color: #2a2a4a; /* Fondo oscuro, similar al de las tarjetas */
+    color: #e0e0e0; /* Texto claro */
+    border: 2px solid #00bcd4; /* Borde azul/cian brillante */
+    border-radius: 8px; /* Bordes redondeados */
+    
+    padding: 5px 10px; /* Relleno interno para darle tamaño de botón */
+    text-decoration: none; 
+    font-size: 1.1em;
+    font-weight: bold;
+    
+    margin-bottom: 30px; /* Aumenta el margen inferior para separarlo del contenido */
+    transition: background-color 0.2s, border-color 0.2s, color 0.2s; /* Transición suave al pasar el ratón */
+}
+
+.back-to-menu-link:hover {
+    background-color: #333d51; /* Ligeramente más claro al pasar el ratón */
+    border-color: #0097a7; /* Borde un poco más oscuro */
+    color: #00bcd4; /* Opcional: El texto se vuelve azul/cian al pasar el ratón */
+}
+
+/* Si tu flecha es un span con clase .icon-arrow, puedes darle estilos específicos */
+.back-to-menu-link .icon-arrow {
+    font-size: 1.2em; /* Hace la flecha un poco más grande */
+    line-height: 1; /* Asegura que la flecha esté bien alineada */
+}
+
+.manz-avatar {
+    /* Mantenemos el estilo para la imagen del avatar */
+    height: 120%; /* Ajuste sutil */
+    width: auto;
+    display: block;
+    position: absolute;
+    bottom: 0;
+    right: 40px;
+}
+

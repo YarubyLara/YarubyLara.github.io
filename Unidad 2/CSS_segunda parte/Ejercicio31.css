@@ -1,0 +1,11 @@
+html {
+    font-size: 16px; 
+}
+#contenedor {
+    padding: 0.5rem; 
+    border: 1px solid gray;
+    background-color: #f0f0f0;
+}
+#contenedor p {
+    margin: 0;
+}

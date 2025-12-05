@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tema 9</title>
+</head>
+
+<script>
+let n1 = parseInt(prompt("Ingrese el primer número:"));
+let n2 = parseInt(prompt("Ingrese el segundo número:"));
+let n3 = parseInt(prompt("Ingrese el tercer número:"));
+
+document.write("<h2>Todos Menores a Diez</h2>");
+document.write("<p>Números ingresados: " + n1 + ", " + n2 + ", " + n3 + "</p>");
+
+if (n1 < 10 && n2 < 10 && n3 < 10) {
+    document.write("<h3>'Todos los números son menores a diez'</h3>");
+} else {
+    document.write("<h3>Al menos uno de los números es mayor o igual a diez.</h3>");
+}
+</script>

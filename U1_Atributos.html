@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>U1 - Atributos HTML</title>
+    <link rel="stylesheet" href="U1_Diseño.css"> 
+</head>
+<body>
+
+<main class="main-content">
+    
+    <a href="index.html" class="back-to-menu-link">
+        <span class="icon-arrow">←</span> Regresar al Menú Principal
+    </a>
+    
+    <div class="content-box">
+        <h2>🏷️ Atributos Fundamentales de HTML</h2>
+        
+        <div class="category-tags">
+            <span class="tag">Unidad 1</span>
+            <span class="tag">HTML</span>
+            <span class="tag">Propiedades</span>
+        </div>
+
+        <section>
+            <h3>Concepto General de Atributos</h3>
+            <p>Los atributos se utilizan para proporcionar información **adicional** o **modificar el comportamiento** de un elemento HTML. Son la clave para hacer que las etiquetas realicen tareas específicas, como enlazar a otra página o mostrar una imagen.</p>
+            
+            <ul>
+                <li>Todos los elementos HTML **pueden** tener atributos.</li>
+                <li>Los atributos siempre se especifican en la **etiqueta de inicio** (o de apertura).</li>
+                <li>Los atributos suelen venir en pares **nombre/valor**, por ejemplo: <code>nombre="valor"</code>.</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section>
+            <h3>El atributo <code>href</code> (Hipervínculos)</h3>
+            <p>La etiqueta <code>&lt;a&gt;</code> define un hipervínculo. El atributo <code>href</code> especifica la **URL de la página** a la que dirige el enlace.</p>
+            
+            <h4>Sintaxis:</h4>
+            <pre>
+&lt;a href="https://www.google.com/"&gt;Ir a Google&lt;/a&gt;
+            </pre>
+            
+        
+        </section>
+
+        <hr>
+
+        <section>
+            <h3>El atributo <code>src</code> (Ruta de la Imagen)</h3>
+            <p>La etiqueta <code>&lt;img&gt;</code> se utiliza para incrustar una imagen. El atributo <code>src</code> especifica la **ruta** (source) a la imagen que se mostrará en el documento.</p>
+            
+            <h4>Sintaxis:</h4>
+            <pre>
+&lt;img src="imagenes/logo.png"&gt;
+            </pre>
+            
+        </section>
+
+        <hr>
+
+        <section>
+            <h3>Atributos <code>width</code> y <code>height</code> (Dimensiones)</h3>
+            <p>La etiqueta <code>&lt;img&gt;</code> también debe contener los atributos <code>width</code> y <code>height</code>, que especifican el ancho y la altura de la imagen (generalmente en píxeles), ayudando al navegador a reservar espacio antes de que la imagen cargue.</p>
+            
+            <h4>Sintaxis:</h4>
+            <pre>
+&lt;img src="logo.png" width="300" height="200"&gt;
+            </pre>
+            
+        </section>
+
+        <hr>
+
+        <section>
+            <h3>El atributo <code>alt</code> (Texto Alternativo)</h3>
+            <p>El atributo <code>alt</code> de la etiqueta <code>&lt;img&gt;</code> especifica un **texto alternativo**. Esto es crucial para la accesibilidad y si, por algún motivo (error en la ruta, conexión lenta, lector de pantalla), la imagen no se puede mostrar. </p>
+            
+            <h4>Sintaxis:</h4>
+            <pre>
+&lt;img src="logo.png" alt="Logo de la empresa en colores cian"&gt;
+            </pre>
+            
+        </section>
+
+        <hr>
+
+        <section>
+            <h3>El atributo <code>style</code> (Estilos en línea)</h3>
+            <p>El atributo <code>style</code> se utiliza para agregar estilos **directamente** a un elemento HTML (como color, fuente, tamaño, etc.). Aunque es útil para pruebas rápidas, se recomienda usar archivos CSS externos para la mayoría de los estilos.</p>
+            
+            <h4>Sintaxis:</h4>
+            <pre>
+&lt;h1 style="color: blue; font-size: 24px;"&gt;Título azul&lt;/h1&gt;
+            </pre>
+            
+        </section>
+
+        <hr>
+
+        <section>
+            <h3>El Atributo <code>title</code> (Información sobre herramientas)</h3>
+            <p>El atributo <code>title</code> define **información adicional** sobre un elemento. El valor del atributo <code>title</code> se mostrará como una pequeña **información sobre herramientas** (tooltip) cuando el usuario pase el cursor del mouse sobre el elemento.</p>
+            
+            <h4>Sintaxis:</h4>
+            <pre>
+&lt;p title="Este es un consejo útil"&gt;Pasa el ratón sobre este texto&lt;/p&gt;
+            </pre>
+            
+        </section>
+        
+    </div>
+</main>
+
+</body>
+</html>

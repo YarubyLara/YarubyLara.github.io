@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tema 7</title>
+</head>
+
+<script>
+let num = parseInt(prompt("Ingrese un número positivo de 1 o 2 dígitos (1 a 99):"));
+
+document.write("<h2>Conteo de Dígitos</h2>");
+document.write("<p>Número ingresado: " + num + "</p>");
+
+if (num >= 1 && num <= 99) {
+
+    if (num >= 10) {
+
+        document.write("<h3>El número tiene dos dígitos.</h3>");
+    } else {
+    
+        document.write("<h3>El número tiene un dígito.</h3>");
+    }
+    
+} else {
+    document.write("<h3 style='color: red;'>El número ingresado está fuera del rango (1-99).</h3>");
+}
+</script>

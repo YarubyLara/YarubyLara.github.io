@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tema 7</title>
+</head>
+
+<script>
+let nota1 = parseInt(prompt("Ingrese la primera nota:"));
+let nota2 = parseInt(prompt("Ingrese la segunda nota:"));
+let nota3 = parseInt(prompt("Ingrese la tercera nota:"));
+
+let promedio = (nota1 + nota2 + nota3) / 3;
+
+document.write("<h2>Estado del Alumno</h2>");
+document.write("<p>Promedio calculado: " + promedio.toFixed(2) + "</p>");
+
+let mensaje;
+
+if (promedio >= 4) {
+    mensaje = "regular";
+} else {
+    mensaje = "reprobado";
+}
+document.write("<h3>Resultado: " + mensaje.toUpperCase() + "</h3>");
+</script>

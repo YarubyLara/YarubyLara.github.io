@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tema 7</title>
+</head>
+</html>
+
+<script>
+let n1 = parseFloat(prompt("Ingrese el primer número:"));
+let n2 = parseFloat(prompt("Ingrese el segundo número:"));
+
+document.write("<h2>Operaciones Condicionales</h2>");
+document.write("<p>Números ingresados: N1=" + n1 + ", N2=" + n2 + "</p>");
+
+if (n1 > n2) {
+    let suma = n1 + n2;
+    let diferencia = n1 - n2;
+    document.write("<h3>Resultado: N1 es mayor que N2</h3>");
+    document.write("<p>Suma: " + suma + "</p>");
+    document.write("<p>Diferencia: " + diferencia + "</p>");
+} else {
+    let producto = n1 * n2;
+    let division = n1 / n2;
+    document.write("<h3>Resultado: N1 es menor o igual que N2</h3>");
+    document.write("<p>Producto: " + producto + "</p>");
+    document.write("<p>División de N1 por N2: " + division.toFixed(2) + "</p>");
+}
+</script>

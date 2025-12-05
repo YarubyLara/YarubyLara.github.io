@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tema 9</title>
+</head>
+
+<script>
+let dia = parseInt(prompt("Ingrese el día de la fecha:"));
+let mes = parseInt(prompt("Ingrese el mes de la fecha:"));
+let anio = parseInt(prompt("Ingrese el año de la fecha:"));
+
+document.write("<h2>Verificar Navidad</h2>");
+document.write("<p>Fecha ingresada: " + dia + "/" + mes + "/" + anio + "</p>");
+
+if (dia == 25 && mes == 12) {
+    document.write("<h3>¡La fecha " + dia + "/" + mes + " corresponde a Navidad! 🎄</h3>");
+} else {
+    document.write("<h3>La fecha no corresponde a Navidad.</h3>");
+}
+</script>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tema 9</title>
+</head>
+
+<script>
+
+let sueldo = parseFloat(prompt("Ingrese el sueldo del operario:"));
+let antiguedad = parseInt(prompt("Ingrese los años de antigüedad:"));
+let sueldoFinal = sueldo;
+let aumento = 0;
+
+document.write("<h2>Aumento de Sueldo Condicional</h2>");
+document.write("<p>Sueldo base: $" + sueldo.toFixed(2) + "</p>");
+document.write("<p>Antigüedad: " + antiguedad + " años</p>");
+
+if (sueldo < 500 && antiguedad >= 10) {
+    aumento = sueldo * 0.20; 
+    sueldoFinal = sueldo + aumento;
+    document.write("<h3>Aplica Aumento del 20% (Sueldo bajo + Alta antigüedad)</h3>");
+
+} else if (sueldo < 500 && antiguedad < 10) {
+    aumento = sueldo * 0.05; 
+    sueldoFinal = sueldo + aumento;
+    document.write("<h3>Aplica Aumento del 5% (Sueldo bajo + Baja antigüedad)</h3>");
+
+} else {
+    
+    document.write("<h3>No aplica aumento (Sueldo mayor o igual a $500)</h3>");
+}
+
+document.write("<p>Monto del Aumento: $" + aumento.toFixed(2) + "</p>");
+document.write("<p>Sueldo Final a pagar: $" + sueldoFinal.toFixed(2) + "</p>");
+
+</script>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 16</title>
+    
+    <style>
+        /* ------------------------------------------- */
+        /* ESTILOS GENERALES Y DE ESTRUCTURA DEL EDITOR */
+        /* ------------------------------------------- */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #F0F0F0; 
+        }
+
+        /* Contenedor principal del editor (simula la ventana) */
+        .editor-window {
+            border: 1px solid #AAA;
+            background-color: white;
+            /* Margen superior para separarlo del borde de la pantalla */
+            margin: 20px; 
+            max-width: 800px; /* Ancho arbitrario para simular la ventana */
+        }
+
+        /* ------------------------------------------- */
+        /* ESTILOS DE PESTAÑAS Y BARRA GRIS SUPERIOR */
+        /* ------------------------------------------- */
+        .tabs-bar {
+            display: flex;
+            background-color: #E0E0E0;
+            padding-top: 5px;
+            border-bottom: 1px solid #AAA;
+        }
+
+        .tab {
+            padding: 5px 15px;
+            border: 1px solid #AAA;
+            border-bottom: none;
+            cursor: pointer;
+            margin-left: 2px;
+            border-radius: 4px 4px 0 0;
+            background-color: #DDD;
+            color: #444;
+            font-size: 14px;
+        }
+        
+        /* Estilo para la pestaña "Ejecución de la página" y la barra gris que continúa */
+        .tab-execution {
+            flex-grow: 1; 
+            background-color: #C0C0C0; /* Gris más oscuro */
+            padding: 5px 15px;
+            font-size: 14px;
+            font-weight: bold;
+            color: #444;
+            border-radius: 4px 4px 0 0;
+        }
+        /* Esto es clave para que la pestaña de ejecución parezca unida */
+        .tab-execution:before {
+            content: "";
+            border-left: 1px solid #AAA;
+            margin-right: -1px;
+        }
+
+
+        /* ------------------------------------------- */
+        /* CONTENEDOR DEL RESULTADO (EL CUADRO BLANCO) */
+        /* ------------------------------------------- */
+        .page-content-wrapper {
+            /* Simula el contenedor blanco donde se ejecuta la página */
+            min-height: 200px; 
+            padding: 0; /* Sin padding interno en este contenedor */
+            margin-top: -1px; 
+            background-color: white;
+        }
+
+        /* **NUEVO:** EL CONTENEDOR CON EL BORDE ALREDEDOR DEL TÍTULO */
+        .title-box-container {
+            /* Fija el borde que se ve fuera del cuadro gris */
+            border-bottom: 1px solid #AAA;
+            border-top: 1px solid #AAA;
+            /* El espacio a la izquierda que se ve */
+            padding-left: 2px; 
+        }
+
+        /* ------------------------------------------- */
+        /* SOLUCIÓN AL PROBLEMA ORIGINAL (CLASE TITULO) */
+        /* ------------------------------------------- */
+        .titulo {
+            /* **PROPIEDADES DE PADDING REQUERIDAS:**
+             * Superior/Inferior: 10px, Izquierda/Derecha: 20px
+             */
+            padding: 10px 20px 10px 20px;
+            
+            /* Eliminar el margen por defecto del h1 */
+            margin: 0; 
+            
+            /* Estilos de apariencia para coincidir con la captura: */
+            background-color: #AAAAAA; /* Gris */
+            color: black;
+            font-weight: bold;
+            font-family: Georgia, serif; 
+            font-size: 2em; 
+            display: block; 
+        }
+    </style>
+</head>
+<body>
+
+    <div class="editor-window">
+        <div class="tabs-bar">
+            <div class="tab">pagina.html</div>
+            <div class="tab">estilos.css</div>
+            <div class="tab-execution">Ejecución de la página</div>
+        </div>
+
+        <div class="page-content-wrapper">
+            <div class="title-box-container">
+                <h1 class="titulo">Prueba de título</h1>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

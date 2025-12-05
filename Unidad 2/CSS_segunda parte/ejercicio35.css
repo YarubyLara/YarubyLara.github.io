@@ -1,0 +1,32 @@
+/* Estilos para el Ejercicio 35: Estilos para Tabla */
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+table {
+    border-collapse: collapse;
+    width: 80%;
+    margin-top: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Regla de estilo que solo afecta a th y td DENTRO de tbody */
+tbody th, tbody td {
+    border: 1px solid #4a90e2; /* Borde específico */
+    padding: 12px;
+    text-align: left;
+    background-color: #ffffff;
+}
+
+/* Estilos generales para el encabezado (thead) que NO usa el selector de arriba */
+thead th {
+    background-color: #4a90e2;
+    color: white;
+    padding: 10px;
+    border: 1px solid #4a90e2;
+}
+
+/* Estilo adicional para alternar el color de las filas en tbody */
+tbody tr:nth-child(even) {
+    background-color: #f3f9ff;
+}

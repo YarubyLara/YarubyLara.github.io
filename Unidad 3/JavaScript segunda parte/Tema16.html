@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tema 16</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+<script>
+    function mostrarRango() {
+        let menor = parseInt(prompt("Ingrese el número menor:"));
+        let mayor = parseInt(prompt("Ingrese el número mayor:"));
+        
+        if (isNaN(menor) || isNaN(mayor)) {
+            document.write("Error: Debe ingresar números válidos.<br>");
+            return;
+        }
+        
+        if (menor > mayor) {
+            document.write("Error: El primer número debe ser menor que el segundo.<br>");
+            return;
+        }
+        document.write("Rango de números desde " + menor + " hasta " + mayor + ":<br>");
+
+        for (let i = menor; i <= mayor; i++) {
+            document.write(i + " ");
+        }
+    }
+    mostrarRango();
+</script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+h1 { margin-bottom: 50px; }
+.parrafo {
+    width: 300px;
+    padding: 15px;
+    margin-bottom: 30px;
+    border: 2px solid #3498db;
+    background-color: #ecf0f1;
+}
+#p1 {
+    background-color: #3498db;
+    color: white;
+    position: relative;
+    z-index: 1;
+}
+#p2 {
+    position: relative;
+    background-color: #e74c3c;
+    color: white;
+    border-color: #e74c3c;
+    top: -40px;
+    left: -10px;
+    z-index: 2;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+}

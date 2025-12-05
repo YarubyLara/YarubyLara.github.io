@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    position: relative; 
+    min-height: 500px;
+    border: 1px solid #ddd;
+}
+#menu-columna {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 200px; 
+    background-color: #2c3e50;
+    color: white;
+    padding: 10px 0;
+    height: 100%; 
+    box-sizing: border-box;
+}
+#menu-columna h3 {
+    text-align: center;
+    margin-top: 0;
+    padding: 10px;
+    border-bottom: 1px solid #34495e;
+}
+
+#menu-columna ul {
+    list-style: none;
+    padding: 0;
+}
+
+#menu-columna li a {
+    display: block;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: white;
+}
+
+#menu-columna li a:hover {
+    background-color: #34495e;
+}
+
+/* Columna de Contenido (Derecha) */
+#contenido-columna {
+    position: absolute;
+    top: 0;
+    left: 200px; /* Empieza donde termina el menú */
+    right: 0; /* Se extiende hasta el final de la página */
+    padding: 20px;
+}

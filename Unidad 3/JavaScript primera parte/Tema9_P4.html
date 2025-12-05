@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tema 9</title>
+</head>
+<script>
+
+let x = parseInt(prompt("Ingrese la coordenada X del punto:"));
+let y = parseInt(prompt("Ingrese la coordenada Y del punto:"));
+
+document.write("<h2>Coordenada en el Plano</h2>");
+document.write("<p>Coordenada ingresada: (" + x + ", " + y + ")</p>");
+
+if (x > 0 && y > 0) {
+    document.write("<h3>El punto se ubica en el 1º Cuadrante.</h3>");
+} else if (x < 0 && y > 0) {
+    document.write("<h3>El punto se ubica en el 2º Cuadrante.</h3>");
+} else if (x < 0 && y < 0) {
+    document.write("<h3>El punto se ubica en el 3º Cuadrante.</h3>");
+} else if (x > 0 && y < 0) {
+    document.write("<h3>El punto se ubica en el 4º Cuadrante.</h3>");
+} else {
+    document.write("<h3>El punto está sobre un eje o en el origen (no está en un cuadrante).</h3>");
+}
+</script>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>   
+    <title> Formulario I</title>
+</head>
+<body>
+
+<form>
+  <fieldset>
+    <legend>Datos fiscales</legend>
+    <input type="radio" id="en_paro" name="estado_laboral" value="en_paro">
+    <label for="en_paro">En paro</label><br>
+    <input type="radio" id="autonomo" name="estado_laboral" value="autonomo">
+    <label for="autonomo">Autónomo</label><br>
+    <input type="radio" id="por_c_ajena" name="estado_laboral" value="por_c_ajena">
+    <label for="por_c_ajena">Por c. ajena</label><br>
+  </fieldset>
+
+  <fieldset>
+    <legend>Datos personales</legend>
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" name="nombre"><br>
+    <label for="apellidos">Apellidos:</label>
+    <input type="text" id="apellidos" name="apellidos"><br>
+    <label for="sueldo">Sueldo:</label>
+    <select id="sueldo" name="sueldo">
+      <option value="mas_400">Más de 400 euros</option>
+      <option value="menos_400">Menos de 400 euros</option>
+      <option value="variables">Variables</option>
+    </select><br>
+    <input type="checkbox" id="enfermedad" name="enfermedad" value="enfermedad">
+    <label for="enfermedad">Con enfermedad profesional</label><br>
+    <input type="checkbox" id="padres" name="padres" value="padres">
+    <label for="padres">Con padres a cargo</label><br>
+    <input type="checkbox" id="hijos" name="hijos" value="hijos">
+    <label for="hijos">Con hijos a cargo</label><br>
+  </fieldset>
+</form>
+
+</body>
+</html>

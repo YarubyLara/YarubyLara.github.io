@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 15</title>
+    
+    <style>
+        /* Estilos generales y simulación de la barra superior (sin cambios) */
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 0;
+        }
+
+        #barra-simulacion {
+            background-color: #EFEFEF;
+            border: 1px solid #B0B0B0;
+            border-bottom: none;
+            display: flex;
+            padding: 0;
+            margin-bottom: -1px;
+        }
+        
+        .pestaña {
+            border: 1px solid #B0B0B0;
+            padding: 5px 15px;
+            margin-right: 5px;
+            font-size: 13px;
+            cursor: pointer;
+            color: #555;
+            background-color: #F8F8F8;
+            border-bottom: none;
+            border-top-left-radius: 5px;
+            border-top-right-radius: 5px;
+            font-weight: bold;
+        }
+
+        .pestaña.activa {
+            background-color: white;
+            border-bottom: 1px solid white;
+        }
+        
+        #contenedor-principal {
+             border: 1px solid #B0B0B0;
+             padding: 0;
+             /* Fondo amarillo claro */
+             background-color: #FFFFE0; 
+        }
+
+        /* -------------------------------------- */
+        /* CLASE REQUERIDA: .titulosecundario */
+        /* -------------------------------------- */
+        .titulosecundario {
+            /* Propiedad Ajustada: Hacemos la letra más gruesa */
+            font-weight: bolder; 
+            
+            /* Bordes horizontales (Arriba 2px, Derecha 0px, Abajo 2px, Izquierda 0px) */
+            border-width: 2px 0px 2px 0px; 
+            border-style: dotted; 
+            border-color: #FF0000; /* Rojo */
+            
+            /* Estilo adicional */
+            font-size: 24px;
+            text-align: center;
+            padding: 20px 10px; 
+            margin: 0; 
+        }
+    </style>
+</head>
+<body>
+    
+    <div id="barra-simulacion">
+        <div class="pestaña">pagina.html</div>
+        <div class="pestaña">estilos.css</div>
+        <div class="pestaña activa">Ejecución de la página</div>
+    </div>
+
+    <div id="contenedor-principal">
+        
+        <h2 class="titulosecundario">Prueba de estilos de bordes en css.</h2>
+        
+    </div>
+    
+</body>
+</html>
